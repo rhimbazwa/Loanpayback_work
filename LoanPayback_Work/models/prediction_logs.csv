@@ -1,0 +1,3 @@
+id,annual_income,debt_to_income_ratio,credit_score,loan_amount,interest_rate,gender,marital_status,education_level,employment_status,loan_purpose,grade_subgrade,timestamp,prediction,confidence
+1000,500000,0.001,300,500000,9.98,Female,Single,High School,Self-employed,Home,10,2025-12-21 12:17:43,1,0.9702221751213074
+1001,1000000,0.001,300,2000000,19.98,Female,Single,High School,Self-employed,Business,10,2025-12-21 12:37:06,1,0.9041101336479187
